@@ -5,8 +5,9 @@ holes, pick a material, and PlateCAM plans the whole job: which operations to
 run, in what order, with which cutter, at what speed and feed. Then it shows
 the cutter running the program and writes the G-code.
 
-It runs entirely in the browser. There is no server and nothing to install to
-try it.
+**Try it: https://banhbaox.github.io/platecam/** and click **Tutorial**.
+
+It runs entirely in the browser. There is no server and nothing to install.
 
 **This is a demo.** The speeds and feeds are conservative starting values.
 Prove out any program before cutting metal with it.
