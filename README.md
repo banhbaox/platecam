@@ -88,5 +88,6 @@ be better for the cutter.
 ## Publishing it
 
 The workflow in `.github/workflows/ci.yml` runs the tests on every push. On the
-main branch it also publishes the built site to GitHub Pages, once Pages is
-turned on for the repository (Settings > Pages > Source: GitHub Actions).
+main branch it can also publish the built site to GitHub Pages. To switch that
+on, set Settings > Pages > Source to GitHub Actions, then add a repository
+variable named `DEPLOY_PAGES` with the value `true`.

@@ -21,14 +21,15 @@ jobs:
       - run: npm test
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3
-        if: github.ref == 'refs/heads/main'
+        if: github.ref == 'refs/heads/main' && vars.DEPLOY_PAGES == 'true'
         with:
           path: dist
 
-  # Publishes the built site to GitHub Pages. Turn Pages on first:
-  # repository Settings > Pages > Source: GitHub Actions.
+  # Publishes the built site to GitHub Pages. To switch it on:
+  #   1. Settings > Pages > Source: GitHub Actions
+  #   2. Settings > Secrets and variables > Actions > Variables: DEPLOY_PAGES = true
   deploy:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && vars.DEPLOY_PAGES == 'true'
     needs: test
     runs-on: ubuntu-latest
     permissions:
